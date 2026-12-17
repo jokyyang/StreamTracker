@@ -58,6 +58,10 @@ import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
 import androidx.core.content.edit
 
+private const val KICK_CLIENT_ID = "KICK_CLIENT_ID"
+private const val KICK_CLIENT_SECRET = "KICK_CLIENT_SECRET"
+private const val TWITCH_CLIENT_ID = "TWITCH_CLIENT_ID"
+private const val TWITCH_CLIENT_SECRET = "TWITCH_CLIENT_SECRET"
 
 class MainActivity : ComponentActivity() {
     private val vm: StreamsViewModel by viewModels()
